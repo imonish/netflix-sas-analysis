@@ -12,7 +12,7 @@ An end-to-end SAS project on the Kaggle **Netflix Movies and TV Shows** catalogu
 
 [![Demo preview](media/demo_preview.gif)](media/demo.mp4)
 
-https://github.com/imonish/netflix-sas-analysis/raw/main/media/demo.mp4
+https://github.com/user-attachments/assets/74522eca-3f0c-4628-99ea-3c0af9fb4758
 
 A one-minute walkthrough: the project in SAS Studio, a clean log, the results, then every chart. If the player doesn't load, [download the MP4](media/demo.mp4).
 
